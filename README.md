@@ -17,28 +17,22 @@ A multi-page interactive HR analytics dashboard built in Power BI, analysing emp
 - Page 5 — Insights & Recommendations
 
 ## Key Findings
-- Overtime is the strongest attrition driver —
-  overtime employees leave at 30.53%, nearly 3x higher than non-overtime staff (10.44%)
-- Salary gap — employees who left earned $82K 
-  vs $119K for those who stayed
-- Young employees aged 20-30 have the highest 
-  attrition at 20.42%
-- Frequent travellers leave at 24.91%, more than 3x higher than non-travelling employees (8.00%)
-- Training utilization is only 50.5%
-- Employees rate themselves 3.98 vs manager 
-  rating of 3.47
+- As a result of overtime, about 3 out of 10 employees leave, without overtime its about 1 in 10
+
+- The lowest paid group loses about 23% of staff against 10% for the highest paid
+
+- About 1 in 5 employees from age 20-30 leave while its 1 in 14 for older age groups
+  
+- Staff are offered about 2 courses a year but take only 1
 
 ## Recommendations
-- Review overtime policies to reduce the 
-  30.53% attrition rate among overtime staff
-- Address salary gap between retained and 
-  departed employees
-- Implement retention programs targeting 
-  the 20-30 age group
-- Improve training utilization from 50.5% 
-  to at least 80%
-- Review business travel policies to reduce 
-  frequent traveller attrition
+- Spread the workload more evenly and hire extra help where overtime is heavy
+
+- Check whether the lowest paid staff are paid fairly compared with similar jobs elsewhere
+
+- Give younger staffs clear career paths such as training and promotion steps 
+
+- Make it easy to use training by giving paid time during work hours
 
 ## Tools Used
 - Power BI Desktop
